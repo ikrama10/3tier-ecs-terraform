@@ -1,0 +1,9 @@
+﻿aws_region     = "us-east-1"
+project_name   = "3tier-ecs"
+aws_account_id = "661013218434"
+db_username    = "dbadmin"
+db_password    = "MySecurePassword123!"
+environment    = "dev"
+instance_type  = "db.t3.micro"
+db_allocated_storage = 20
+db_max_allocated_storage = 100
