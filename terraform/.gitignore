@@ -1,0 +1,8 @@
+# Ignore terraform local state and providers
+.terraform/
+*.tfstate
+*.tfstate.backup
+
+# Ignore zip and binaries
+*.zip
+*.exe
