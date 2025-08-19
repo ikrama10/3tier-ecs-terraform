@@ -1,0 +1,11 @@
+# Terraform local files
+.terraform/
+*.tfstate
+*.tfstate.backup
+
+# Crash logs
+crash.log
+
+# Ignore zip and exe files
+*.zip
+*.exe
