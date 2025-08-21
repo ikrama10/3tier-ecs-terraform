@@ -135,3 +135,9 @@ resource "aws_ecr_lifecycle_policy" "db_client" {
     ]
   })
 }
+
+# Set VPC and subnet variables for jump host
+locals {
+  vpc_id = module.vpc.vpc_id
+  public_subnet_ids = module.vpc.public_subnet_ids
+}
