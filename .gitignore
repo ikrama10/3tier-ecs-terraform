@@ -5,6 +5,10 @@
 terraform/*.tfstate
 terraform/*.tfstate.backup
 
+# Large files and AWS CLI
+awscliv2.zip
+aws/
+
 # Crash logs
 crash.log
 
